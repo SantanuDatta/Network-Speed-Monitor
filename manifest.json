@@ -25,12 +25,26 @@
   "browser_action": {
     "default_area": "navbar",
     "default_title": "Network Speed Monitor",
-    "default_icon": "assets/icons/toolbar-white.svg",
+    "default_icon": {
+      "16": "assets/icons/toolbar-white-16.png",
+      "32": "assets/icons/toolbar-white-32.png",
+      "64": "assets/icons/toolbar-white-64.png"
+    },
     "theme_icons": [
       {
         "light": "assets/icons/toolbar-white.svg",
         "dark": "assets/icons/toolbar-black.svg",
         "size": 16
+      },
+      {
+        "light": "assets/icons/toolbar-white.svg",
+        "dark": "assets/icons/toolbar-black.svg",
+        "size": 32
+      },
+      {
+        "light": "assets/icons/toolbar-white.svg",
+        "dark": "assets/icons/toolbar-black.svg",
+        "size": 64
       }
     ],
     "default_popup": "popup.html"
